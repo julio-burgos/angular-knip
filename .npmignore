@@ -1,0 +1,26 @@
+# Source files
+src/
+tsconfig.json
+tsdown.config.ts
+
+# Development files
+*.test.ts
+*.spec.ts
+.vscode/
+.idea/
+
+# Build artifacts
+*.log
+*.tsbuildinfo
+
+# Git
+.git/
+.gitignore
+
+# CI
+.github/
+.gitlab-ci.yml
+
+# Documentation (keep README.md)
+docs/
+examples/
